@@ -1,8 +1,8 @@
-# 🎮 Steam Game Price Visualizations
+# Steam Game Price Visualizations
 
 An exploratory look at Steam game prices, system requirements, and user-assigned tags. Browse the charts below or find the image files in [`visualizations/`](visualizations/).
 
-## 🧭 Contents
+## Contents
 
 - [How the dataset is assembled](#how-the-dataset-is-assembled)
 - [Price and system requirements](#price-and-system-requirements)
@@ -11,7 +11,7 @@ An exploratory look at Steam game prices, system requirements, and user-assigned
 - [Tags with the highest average game price](#tags-with-the-highest-average-game-price)
 - [Tags with the highest positive rating ratio](#tags-with-the-highest-positive-rating-ratio)
 
-## 🧪 How the dataset is assembled
+## How the dataset is assembled
 
 The data begins with a selected list of games, rather than every game on Steam. Game titles are matched to Steam listings so each game can be looked up reliably. If a title does not match exactly, a close match is tried, followed by a Steam Store search; titles that still cannot be found are left out of later analysis.
 
@@ -21,7 +21,7 @@ Before analysis, the dataset is narrowed to games with a price above zero and en
 
 The tag charts compare tags that appear on at least five games where applicable, and the popularity chart groups less common tags together as “Other.” The storage and memory charts focus on games released in 2020 or later. Steam's store information can change over time, and some details may not be available for every game, so the charts reflect the information collected for this dataset.
 
-## 💻 Price and system requirements
+## Price and system requirements
 
 These box plots compare listed game prices across minimum requirement ranges. Each box shows the middle half of prices, the line inside it marks the median, and points beyond the whiskers (if shown) indicate unusually high or low prices. The source data is limited to games released in 2020 or later.
 
@@ -37,7 +37,7 @@ Each group represents a range of required storage in GB. Compare the medians and
 
 Each group represents a range of required memory in GB. The box and whiskers summarize the price distribution in that range. Larger requirements do not necessarily imply higher prices; compare the distributions rather than relying on a single game.
 
-## 🏷️ Steam tags
+## Steam tags
 
 Steam games can have multiple tags, so a game may contribute to more than one category in these charts.
 
